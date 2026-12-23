@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+
+id = "xmas_cube"
+version = "1.1.2"
+name = "Christmas Cube"
+tagline = "Triple-click the default cube to unwrap your present"
+maintainer = "Nice and Easy Studio"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["3D View", "Object"]
