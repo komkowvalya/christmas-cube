@@ -7,7 +7,7 @@ A small Blender extension for Christmas 2026.
 
 ## Install
 
-1. Download **[christmas_cube.zip](https://github.com/komkowvalya/christmas-cube/releases/latest/download/christmas_cube.zip)** from the latest release.
+1. Download **[christmas_cube.zip](https://github.com/komkowvalya/christmas-cube/raw/main/christmas_cube.zip)**.
 2. Drag the zip into a Blender window,
    or use **Edit › Preferences › Get Extensions › Install from Disk**.
 
